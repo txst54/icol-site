@@ -15,3 +15,7 @@ bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+## In Progress
+
+Porting Amanda Ghassaei's origami simulator to typescript/react for UX visualizations
